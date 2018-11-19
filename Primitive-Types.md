@@ -1,4 +1,28 @@
 In this section we'll explore a few of the extensions on the primitive types that's included on this Pod.
 
 # String
-In the string type we have the `Stringable` protocol. 
+In the string type we have the `Stringable` protocol. This protocol adds two functions to it's parent.
+
+## isValidEmail
+This function receives a string as parameter and verifies if it corresponds to an e-mail address, accordingly to the following regular expression `[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}`. It's usage is very simple as we can see below.
+
+```swift
+class ViewController: UIViewController, Stringable {
+        let email = "an@email.com"
+        let isValid = isValidEmail(email: email)
+}
+```
+
+## isPasswordValid
+This function receives a string, and returns a boolean corresponding to the minimal size of the string, wich currently is 5.
+
+```swift
+class ViewController: UIViewController, Stringable {
+        let password = "12345"
+        let isValid = isPasswordValid(password: password)
+}
+```
+
+
+
+
