@@ -37,7 +37,6 @@ class ViewController: UIViewController, Stringable {
 ```
 
 ***
-
 # Int
 The int type has the following extended functions.
 
@@ -49,5 +48,33 @@ class ViewController: UIViewController {
         let numberSpelled = number.asWord()
 }
 ```
+
+***
+# Struct
+The following structs are included on the pod.
+
+### Messages
+```swift
+public struct StringMessages {
+    public static var okButton = "Ok"
+    public static var cancelButton = "Cancel"
+    public static var takePhoto = "Take Photo"
+    public static var choosePhoto = "Choose Photo"
+}
+```
+
+***
+# Enum
+The following enums are included on the pod.
+
+### Result
+```swift
+public enum Result<T> {
+    case success(T)
+    case failure(Error)
+}
+```
+
+
 
 
