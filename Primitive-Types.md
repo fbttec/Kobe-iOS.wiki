@@ -1,9 +1,22 @@
 In this section we'll explore a few of the extensions on the primitive types that's included on this Pod.
 
 # String
+The primitive string type has the following extended functions.
+
+### toDate
+This function converts a string to a optional date object, the actual supported date format is `yyyy-MM-dd'T'HH:mm:ss.SSSZZZZZ`.
+
+```swift
+class ViewController: UIViewController {
+        let dateString = ""2018-10-01'T'12:30:40.970ZZZZZ""
+        let date = dateString.toDate()!
+}
+```
+
+## Stringable protocol
 In the string type we have the `Stringable` protocol. This protocol adds two functions to it's parent.
 
-## isValidEmail
+### isValidEmail
 This function receives a string as parameter and verifies if it corresponds to an e-mail address, accordingly to the following regular expression `[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}`. It's usage is very simple as we can see below.
 
 ```swift
@@ -13,7 +26,7 @@ class ViewController: UIViewController, Stringable {
 }
 ```
 
-## isPasswordValid
+### isPasswordValid
 This function receives a string, and returns a boolean corresponding to the minimal size of the string, wich currently is 5.
 
 ```swift
