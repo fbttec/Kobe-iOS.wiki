@@ -50,6 +50,55 @@ class ViewController: UIViewController {
 ```
 
 ***
+# Double
+The double type has the following extended functions.
+
+### formatPoints
+The this function returns a string with the correct formatting to the thousand and million separators.
+```swift
+class ViewController: UIViewController {
+        let number = 1000.00
+        let numberFormated = number.formatPoints()
+}
+```
+
+***
+# Date
+The date type has the following extended functions.
+
+### daysBetween
+The this function returns a int that represents the amount of days between the provided date and the date passed in the parameters.
+
+```swift
+class ViewController: UIViewController {
+        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: Date().noon)!
+        let yesterday = Calendar.current.date(byAdding: .day, value: -1, to: Date().noon)!
+        let numOfDays = tomorrow.daysBetween(yesterday)
+}
+```
+
+### hoursBetween
+The this function returns a int that represents the amount of hours between the provided date and the date passed in the parameters.
+
+```swift
+class ViewController: UIViewController {
+        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: Date().noon)!
+        let yesterday = Calendar.current.date(byAdding: .day, value: -1, to: Date().noon)!
+        let numOfDays = tomorrow.hoursBetween(yesterday)
+}
+```
+
+### truncateDate
+The this function returns a date formatted with only the day, month and year information.
+
+```swift
+class ViewController: UIViewController {
+        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: Date().noon)!
+        let numOfDays = tomorrow.truncateDate()
+}
+```
+
+***
 # Struct
 The following structs are included on the pod.
 
