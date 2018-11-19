@@ -36,6 +36,18 @@ class ViewController: UIViewController, Stringable {
 }
 ```
 
+***
 
+# Int
+The int type has the following extended functions.
+
+### asWord
+The `asWord` function returns a string with the spelling of the integer number.
+```swift
+class ViewController: UIViewController {
+        let number = 100
+        let numberSpelled = number.asWord()
+}
+```
 
 
