@@ -39,7 +39,7 @@ Exists a protocol, wich you can conform to in your viewControllers, that has som
 This function registers the current viewController to receive notifications from keyboard actions. More specifically the `keyboardWillShowNotification` and the `keyboardWillHideNotification` actions.
 
 ```swift
-class ViewController: UIViewController {
+class ViewController: UIViewController, Keyboardable {
   self.registerForKeyboardNotifications()
 }
 ```
@@ -48,7 +48,7 @@ class ViewController: UIViewController {
 This function deregisters the current viewController to receive notifications from keyboard actions. More specifically the `keyboardWillShowNotification` and the `keyboardWillHideNotification` actions.
 
 ```swift
-class ViewController: UIViewController {
+class ViewController: UIViewController, Keyboardable {
   self.deregisterFromKeyboardNotifications()
 }
 ```
