@@ -62,8 +62,17 @@ class ViewController: UIViewController {
   let color = UIColor(hexString: "#FFFFFF")
 }
 ```
-***
 
+***
+# UIButton
+There's an extended function on the UIButton class that can easily change the background color of the button on a specific state.
+
+```swift
+class ViewController: UIViewController {
+   let button = UIButton()
+   button.setBackgroundColor(color: UIColor.white, forState: UIControl.State.focused)
+}
+```
 
 
 
