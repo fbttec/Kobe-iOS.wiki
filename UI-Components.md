@@ -33,7 +33,7 @@ This function alters the space amongst lines of the UILabel text.
 ```
 ***
 # UIKeyboard
-Exists a protocol, wich you can conform to in your viewControllers, that has some  
+Exists a protocol, wich you can conform to in your viewControllers, that has some helper functions.
 
 ### registerForKeyboardNotifications
 This function registers the current viewController to receive notifications from keyboard actions. More specifically the `keyboardWillShowNotification` and the `keyboardWillHideNotification` actions.
@@ -54,3 +54,19 @@ class ViewController: UIViewController, Keyboardable {
 ```
 
 ***
+# UIColor
+The UIColor class has been extended to include a convenience init in wich you cans pass in a `String` with the HEX name of the desired color.
+
+```swift
+class ViewController: UIViewController {
+  let color = UIColor(hexString: "#FFFFFF")
+}
+```
+***
+
+
+
+
+
+
+
