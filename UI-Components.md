@@ -74,6 +74,11 @@ class ViewController: UIViewController {
 }
 ```
 
+# GradientButton
+There's also a new version of UIButton that is the `GradientButton`. This type of button is built to have a gradient background set on the horizontal or on the diagonal. It also has it's properties set conforming the `@IBInspectable` notation. 
+
+![](https://drive.google.com/file/d/1eDrg92mFxuEC-1Tyx7ujSKpji7ZhLz4v/view?usp=sharing)
+
 
 
 
