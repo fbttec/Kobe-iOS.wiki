@@ -9,3 +9,48 @@ This function adds a fading layer animation to the view, it receives the time in
 ```swift
 self.view.fadeTransition(10.0)
 ```
+
+***
+# UILabel
+The following functions are extensions of the UILabel component.
+
+### setCharacterSpacing
+This function alters the space amongst characters of the UILabel text.
+
+```swift
+  let label = UILabel()
+  label.text = "some random text"
+  label.setCharacterSpacing(1.0)
+```
+
+### setLineSpacing
+This function alters the space amongst lines of the UILabel text.
+
+```swift
+  let label = UILabel()
+  label.text = "some random text\nanother random text"
+  label.setLineSpacing(lineSpacing: 1.0, lineHeightMultiple: 2.0)
+```
+***
+# UIKeyboard
+Exists a protocol, wich you can conform to in your viewControllers, that has some  
+
+### registerForKeyboardNotifications
+This function registers the current viewController to receive notifications from keyboard actions. More specifically the `keyboardWillShowNotification` and the `keyboardWillHideNotification` actions.
+
+```swift
+class ViewController: UIViewController {
+  self.registerForKeyboardNotifications()
+}
+```
+
+### deregisterFromKeyboardNotifications
+This function deregisters the current viewController to receive notifications from keyboard actions. More specifically the `keyboardWillShowNotification` and the `keyboardWillHideNotification` actions.
+
+```swift
+class ViewController: UIViewController {
+  self.deregisterFromKeyboardNotifications()
+}
+```
+
+***
