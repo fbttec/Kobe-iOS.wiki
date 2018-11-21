@@ -123,6 +123,18 @@ class ViewController: UIViewController {
 }
 ```
 
+***
+# UITextView
+There's an extended variable on the UITextView named `placeholder`, by setting this value your textView will automatically receive a gray text placeholder wich will automatically adjusts itself to the view.
 
+```swift
+class ViewController: UIViewController {
+ override func viewDidLoad() {
+   let text : UITextView = UITextView(frame: self.view.bounds)
+   text.placeholder = "this is a placeholder text"
+   self.view.addSubview(text)
+ }
+}
+```
 
 
