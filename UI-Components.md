@@ -156,11 +156,15 @@ class ViewController: UIViewController {
 
 ***
 # GradientView
-The GradientView is a new component extended from the UIView in wich there's a gradient background, the backgrou can be set in diagonal or horizontal, and the you can set the colors of it using the Storyboard since it's properties conforms to the IBInspectable annotation.
+The GradientView is a new component extended from the UIView in wich there's a gradient background, the background can be set in diagonal or horizontal, plus you can set the colors of it using the Storyboard since it's properties conforms to the IBInspectable annotation.
 
 ![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/gradient_view.png)
 
+***
+# UIView
+The UIView has been extended to have a few more design options avaliable in an ease way, can set the new properties using the Storyboard since it conforms to the IBInspectable annotation. On the screenshoot below you can see a few of these properties.
 
+![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/view_extended.png)
 
 
 
