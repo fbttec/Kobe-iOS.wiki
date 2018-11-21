@@ -137,4 +137,33 @@ class ViewController: UIViewController {
 }
 ```
 
+***
+# PickerImageController
+The PickerImageController is a utility ViewController that has the function of getting images from the users's photo collection or the camera, it's very important to set the `imageClosure` variable since it's called on the user selection of 
+
+
+```swift
+class ViewController: UIViewController {
+ override func viewDidLoad() {
+     let imagePicker : PickerImageController = PickerImageController()
+     imagePicker.imageClosure = {(image : UIImage?) in foo() }
+     self.present(imagePicker, animated: true) {
+        bar()
+     }
+ }
+}
+```
+
+***
+# GradientView
+The GradientView is a new component extended from the UIView in wich there's a gradient background, the backgrou can be set in diagonal or horizontal, and the you can set the colors of it using the Storyboard since it's properties conforms to the IBInspectable annotation.
+
+![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/gradient_view.png)
+
+
+
+
+
+
+
 
