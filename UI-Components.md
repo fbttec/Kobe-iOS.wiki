@@ -79,6 +79,27 @@ There's also a new version of UIButton that is the `GradientButton`. This type o
 
 ![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/gradient_button.png)
 
+***
+# UIAlert
+The UIViewController has been extended in order to display alerts in a more ease way. Below you can have more details on these specific functions.
+
+### displayAlert
+This method has two possibilities of input parameters, wich you can see on the below list, and it's result is a alert view presented on top of your viewController.
+
+Input parameters:
+* Tittle : String ( optional )
+* Message : String ( required )
+* Action : UIAlertAction ( optional )
+
+Return values:
+* Void
+
+```swift
+class ViewController: UIViewController {
+  let action: UIAlertAction = UIAlertAction(title: "ok", style: UIAlertAction.Style.default)
+  self.displayAlert(title: "some alert", message: "some message", action: action)
+}
+```
 
 
 
