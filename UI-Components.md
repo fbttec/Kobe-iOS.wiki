@@ -87,7 +87,7 @@ The UIViewController has been extended in order to display alerts in a more ease
 This method has two possibilities of input parameters, wich you can see on the below list, and it's result is a alert view presented on top of your viewController.
 
 Input parameters:
-* Tittle : String ( optional )
+* Title : String ( optional )
 * Message : String ( required )
 * Action : UIAlertAction ( optional )
 
@@ -101,6 +101,27 @@ class ViewController: UIViewController {
 }
 ```
 
+### displayConfirmationAlert
+This method has two possibilities of input parameters, wich you can see on the below list, and it's result is a alert view presented on top of your viewController. Notice that in this case the UIAlertAction is required since it's the handler for the `ok` option of your confirmation controller.
+
+Input parameters:
+* Message : String ( required )
+* okTitle : String ( optional )
+* CancelTitle : String ( optional )
+* Action : UIAlertAction ( required )
+
+Return values:
+* Void
+
+```swift
+class ViewController: UIViewController {
+   let action : UIAlertAction = UIAlertAction(title: "a", style: UIAlertAction.Style.default) { 
+         (action) in
+            foo()
+   }
+  self.displayAlert(title: "some alert", message: "some message", action: action)
+}
+```
 
 
 
