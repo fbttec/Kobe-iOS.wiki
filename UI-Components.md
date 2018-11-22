@@ -77,7 +77,7 @@ class ViewController: UIViewController {
 # GradientButton
 There's also a new version of UIButton that is the `GradientButton`. This type of button is built to have a gradient background set on the horizontal or on the diagonal. It also has it's properties set conforming the `@IBInspectable` notation. 
 
-![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/gradient_button.png)
+![](https://github.com/fbttec/Kobe-iOS/blob/master/Example/docs/gradient_button.png)
 
 ***
 # UIAlert
@@ -158,13 +158,13 @@ class ViewController: UIViewController {
 # GradientView
 The GradientView is a new component extended from the UIView in wich there's a gradient background, the background can be set in diagonal or horizontal, plus you can set the colors of it using the Storyboard since it's properties conforms to the IBInspectable annotation.
 
-![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/gradient_view.png)
+![](https://github.com/fbttec/Kobe-iOS/blob/master/Example/docs/gradient_view.png)
 
 ***
 # UIView
 The UIView has been extended to have a few more design options avaliable in an ease way, can set the new properties using the Storyboard since it conforms to the IBInspectable annotation. On the screenshoot below you can see a few of these properties.
 
-![](https://github.com/fbttec/Kobe-iOS/blob/refactor/Example/docs/view_extended.png)
+![](https://github.com/fbttec/Kobe-iOS/blob/master/Example/docs/view_extended.png)
 
 
 
